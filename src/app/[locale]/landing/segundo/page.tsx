@@ -365,7 +365,7 @@ export default function LandingGrado2() {
 
       {/* Top Banner de Promoción */}
       <div className="bg-gradient-to-r from-amber-400 via-orange-400 to-amber-400 text-slate-950 py-2.5 px-4 text-center font-black text-xs sm:text-sm shadow-md sticky top-0 z-50">
-        🎁 <strong>Hasta el 31 de octubre: libro digital de 1°, 2°, 3°, 4° y 5° gratis</strong>
+        🎁 <strong>Pruébelo 17 días gratis: libro digital de 1°, 2°, 3°, 4° y 5°</strong>
       </div>
 
       {/* =================================================================== */}
@@ -431,7 +431,7 @@ export default function LandingGrado2() {
                 onClick={handleOpenRegisterModal}
                 className="w-full sm:w-auto bg-gradient-to-r from-emerald-500 via-emerald-600 to-green-600 hover:from-emerald-600 hover:to-green-700 text-white font-black text-lg sm:text-xl py-4 sm:py-4.5 px-8 sm:px-12 rounded-2xl shadow-[0_10px_30px_rgba(16,185,129,0.45)] hover:shadow-[0_15px_35px_rgba(16,185,129,0.55)] transition-all duration-200 hover:-translate-y-1 active:translate-y-0 cursor-pointer flex items-center justify-center gap-2.5 text-center"
               >
-                <span>Empieza gratis — solo hasta el 31 de octubre</span>
+                <span>Empieza gratis — 17 días de prueba</span>
                 <span className="text-xl">✨</span>
               </button>
 
@@ -987,7 +987,7 @@ export default function LandingGrado2() {
                   Garantía incondicional de 7 días
                 </h3>
                 <p className="text-gray-700 text-sm sm:text-base leading-relaxed">
-                  Prueba el módulo con tu hijo durante 7 días completos. Si sientes que no logra mayor claridad en sus operaciones o no estás satisfecho con la metodología, te devolvemos el 100% de tu dinero de forma inmediata.
+                  Prueba el módulo con tu hijo durante 17 días completos. Si sientes que no logra mayor claridad en sus operaciones o no estás satisfecho con la metodología, te devolvemos el 100% de tu dinero de forma inmediata.
                 </p>
               </div>
             </div>
