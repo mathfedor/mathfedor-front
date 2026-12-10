@@ -775,9 +775,6 @@ export default function NuevaLandingPage() {
                 <p className="nombre">Mensual</p>
                 <p className="precio">$24.999</p>
                 <p className="equiv">al mes</p>
-                <p className="detalle">
-                  Todo lo de arriba, más un libro en Excel de regalo. Puede cancelar cuando quiera.
-                </p>
               </div>
               <div className="plan destacado">
                 <span className="sello">Casi 5 meses gratis</span>
