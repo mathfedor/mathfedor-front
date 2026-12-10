@@ -104,7 +104,7 @@ export default function BooksPage() {
     <>
       <div className="min-h-screen bg-gradient-to-b from-orange-50 to-white">
         {/* Hero Section con imagen de fondo */}
-        <section className="relative h-[600px] w-full overflow-hidden">
+        <section className="relative min-h-[600px] w-full overflow-hidden">
           <Image
             src="/home-image.png"
             alt={`${t('hero.title_line1')} ${t('hero.title_highlight')} ${t('hero.title_line2')}`}
@@ -112,15 +112,15 @@ export default function BooksPage() {
             className="object-cover w-full h-full"
             priority
           />
-          <div className="absolute inset-0 bg-blue-600 bg-opacity-20"></div>
+          <div className="absolute inset-0 bg-gradient-to-r from-blue-900/80 via-blue-800/50 to-transparent"></div>
 
           {/* Contenido superpuesto */}
-          <div className="relative z-10 flex items-center h-full">
+          <div className="relative z-10 flex items-center min-h-[600px] py-16">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
                 {/* Texto principal */}
                 <div className="text-white">
-                  <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                  <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight [text-shadow:0_2px_12px_rgba(0,0,0,0.6)]">
                     {t('hero.title_line1')}
                     <br />
                     <span className="text-orange-300">{t('hero.title_highlight')}</span>

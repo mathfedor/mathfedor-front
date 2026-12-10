@@ -31,19 +31,19 @@ export default function HomePage() {
   return (
     <div className="min-h-screen">
       {/* Hero Section con video de fondo y texto superpuesto */}
-      <section className="relative h-[600px] bg-blue-600 w-full overflow-hidden">
+      <section className="relative min-h-[600px] bg-blue-600 w-full overflow-hidden">
         <video autoPlay loop muted playsInline className="absolute inset-0 w-full h-full object-cover">
           <source src="/fedor-descargas.mp4" type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-blue-600 bg-opacity-60"></div>
 
         {/* Contenido superpuesto */}
-        <div className="relative z-10 flex items-center h-full">
+        <div className="relative z-10 flex items-center min-h-[600px] py-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
               {/* Texto principal */}
               <div className="text-white">
-                <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight [text-shadow:0_2px_12px_rgba(0,0,0,0.6)]">
                   {t('hero.title_line1')}
                   <br />
                   <span className="text-orange-300">{t('hero.title_highlight')}</span>
